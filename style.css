@@ -1,0 +1,355 @@
+
+body{
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+section.landing-page{
+    background: linear-gradient(rgba(0, 0, 0, 0.349), rgba(0, 0, 0, 0.349)), url("ANEJ_DIGITAL_ressources/images/banniere-accueil.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+section.subland{
+    padding-top: 60px;
+}
+
+header.entete{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 70px 5px 70px ;
+    background-color: black;
+    color: white;
+    border-bottom: 3px solid #087BFF;
+}
+div.navig{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+}
+
+.navig li a{
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #087BFF;
+}
+
+p.pi{
+    font-size: 20px;
+    color: #087BFF;
+    margin-left: 75px;
+}
+p.pii{
+    font-size: 25px;
+    color: #087BFF;
+    margin-left: 75px;
+}
+p.piii{
+    font-size: 20px;
+    color: white;
+    margin-left: 75px;
+}
+h1{
+    font-size: 35px;
+    color: white;
+    margin-left: 75px;
+}
+span.vict{
+    font-size: 50px;
+}
+.boutons-actions{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 75px;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 2px solid #00C8FF ;
+    border-radius: 100px;
+    background-color: #0a062a;
+    color: white;
+    padding: 13px; 
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+.btn img{
+    width: 15px;
+    height: 15px;
+    display: block;
+}
+li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.img{
+    width: 15px;
+}
+
+.opage{
+    background-color: black;
+}
+.propos{
+    margin: 0;
+    border-top: 3px solid #087BFF;
+}
+
+
+
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+    gap: 80px;
+}
+span{
+    color: #087BFF;
+}
+.ordi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: larger;
+    color: white;
+    gap: 20px;
+}
+
+p{
+    font-size: 30px;
+    color: white;
+}
+.txtimg1{
+    color: #dddddd;
+    font-size: large;
+}
+
+.spani{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin-top: 10px;
+    margin-right: 70px;
+    gap: 20px;
+}
+.sp{
+    border: 1px solid #087BFF;
+    border-radius: 85px;
+    padding: 10px;
+    font-size: 12px;
+}
+.hack{
+    width: 10px;
+}
+
+.compet{
+    background-color: black;
+}
+
+.linux{
+    width: 220px;
+    height: 300px;
+    border: 2px solid #00C8FF;
+    border-radius: 30px;
+}
+
+.fig2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.tech{
+    padding-bottom: 5px;
+}
+.p{
+    width: 760px;
+    border: 1px solid #087BFF;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #090941;
+    font-size: 13px;
+}
+
+.f{
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 80%;
+}
+
+.bbimg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 30px;
+}
+.bimg{
+    width: 350px;
+    height: 250px;
+    border: 2px solid #087BFF;
+    border-radius: 10px;
+    padding: 2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.imgT{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: top;
+}
+
+.fig3{
+    color: white;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    padding: 12px;
+    background: linear-gradient(transparent, #000000e6);
+    background-color: black;
+}
+
+.fig3 h3,
+.fig3 p{
+    margin: 0;
+}
+
+.fig3 p{
+    margin-top: 6px;
+    font-size: 14px;
+    color: grey;
+    opacity: 80%;
+}
+
+.fig3 #bouton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #087BFF;
+    border-radius: 30px;
+    padding: 10px;
+    background-color: black;
+    color: #087BFF;
+    gap: 4px;
+    cursor: pointer;
+}
+#bouton img{
+    width: 15px;
+}
+hr{
+    opacity: 0;
+}
+
+.contact p{
+    margin: 30px;
+}
+div p{
+    font-size: 20px;
+}
+div p span{
+    font-size: 15px;
+    color: #bebdbd;
+    opacity: 80%;
+}
+.join{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.tchai{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.tchai h4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid #087BFF;
+    border-radius: 60px;
+    padding: 10px;
+    padding-right: 10px;
+    font-size: 13px;
+    color: white;
+    font-weight: 100;
+}
+
+
+#p1{
+    color: #00C8FF;
+}
+.tchi figure{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+footer{
+    border-top: 2px solid #087BFF ;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    align-items: center;
+}
+
+footer p{
+    font-size: 15px;
+    font-weight: 100;
+}
+footer p strong{
+    font-size: 15px;
+    color: #00C8FF;
+}
+
+/* imagege de fond pour page <<à propos>> */
+
+.prop{
+    background: linear-gradient(rgba(23, 0, 0, 0.459), rgba(0, 0, 0, 0.459)), url(ANEJ_DIGITAL_ressources/images/fond-hexagonal.jpg);
+    background-position: center;
+    background-size: cover;
+    border-bottom: 100px solid #090941;
+}
+
+/* imagege de fond pour page <<Compétences>> */
+
+.comp{
+    background: linear-gradient(rgba(23, 0, 0, 0.459), rgba(0, 0, 0, 0.459)), url(ANEJ_DIGITAL_ressources/images/paysage-japonais.jpg);
+    background-position: center;
+    background-size: cover;
+    border-bottom: 100px solid #090941;
+}
+
+.comp ol{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 30px;
+}
