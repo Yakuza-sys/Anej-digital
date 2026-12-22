@@ -1,0 +1,19 @@
+ANEJ DIGITAL — Pack de ressources visuelles
+
+CONTENU
+- images/: illustrations JPG extraites individuellement de la planche générée (bannière, logo, avatar, bureau, globe, fonds, etc.).
+- icons/: petites icônes SVG indépendantes, modifiables et redimensionnables sans perte.
+
+UTILISATION HTML
+<img src="images/banniere-accueil.jpg" alt="Bannière d’accueil">
+<img src="images/logo-anej-digital.jpg" alt="Logo ANEJ Digital">
+<img src="icons/icon-code.svg" alt="">
+
+CONSEILS
+1. Décompresse ce dossier à côté de ton fichier index.html.
+2. Les fichiers JPG sont des illustrations raster; les SVG sont les icônes nettes et légères.
+3. Le logo et certaines illustrations sont des crops d’une planche générée : vérifie leur cadrage et recoupe-les si nécessaire avant publication.
+4. Remplace les textes, coordonnées, liens sociaux et projets par tes vraies informations.
+
+Palette suggérée
+Fond : #050914 | Bleu : #087BFF | Cyan : #00C8FF | Texte : #F4F7FF

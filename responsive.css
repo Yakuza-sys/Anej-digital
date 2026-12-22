@@ -1,0 +1,322 @@
+
+/* Responsive overrides - loaded after style.css */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+.entete {
+    flex-wrap: wrap;
+}
+
+.navig {
+    flex-wrap: wrap;
+}
+
+.landing-page {
+    min-height: 520px;
+}
+
+.subland {
+    padding-bottom: 60px;
+}
+
+.ordi img {
+    max-width: 48%;
+}
+
+.bbimg {
+    flex-wrap: wrap;
+}
+
+.prop,
+.comp {
+    min-height: 100vh;
+}
+
+.prop > p {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 70px 60px;
+    line-height: 1.7;
+}
+
+@media (max-width: 1100px) {
+    header.entete {
+        padding-left: 35px;
+        padding-right: 35px;
+    }
+
+    div.navig {
+        gap: 20px;
+    }
+
+    p.pi,
+    p.pii,
+    p.piii,
+    h1,
+    .boutons-actions {
+        margin-left: 35px;
+    }
+
+    .ordi {
+        padding: 0 35px;
+    }
+
+    .spani {
+        margin-right: 0;
+        flex-wrap: wrap;
+    }
+
+    .fig2 {
+        padding: 0 35px;
+    }
+
+    .p {
+        width: min(600px, 55vw);
+    }
+
+    .bimg {
+        width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    header.entete {
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 20px;
+    }
+
+    header.entete > img {
+        width: 58px;
+        height: 58px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    div.navig {
+        width: 100%;
+        justify-content: center;
+        gap: 8px 16px;
+    }
+
+    .navig li a,
+    .navig li {
+        font-size: 14px;
+    }
+
+    section.subland {
+        padding: 45px 20px 60px;
+    }
+
+    p.pi,
+    p.pii,
+    p.piii,
+    h1,
+    .boutons-actions {
+        margin-left: 0;
+    }
+
+    p.pi,
+    p.pii,
+    p.piii {
+        text-align: center;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    span.vict {
+        font-size: 43px;
+    }
+
+    .boutons-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    h2 {
+        gap: 18px;
+        font-size: 30px;
+        text-align: center;
+    }
+
+    h2 p {
+        margin: 20px 0;
+    }
+
+    h2 span {
+        width: 45px;
+        overflow: hidden;
+    }
+
+    .ordi {
+        flex-direction: column;
+        padding: 0 20px 30px;
+        text-align: center;
+    }
+
+    .ordi img {
+        max-width: 100%;
+        width: 520px;
+    }
+
+    .txtimg1 {
+        max-width: 600px;
+    }
+
+    .spani {
+        justify-content: center;
+    }
+
+    .fig2 {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+
+    .linux {
+        width: 180px;
+        height: 240px;
+    }
+
+    .figi {
+        width: 100%;
+    }
+
+    .p {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .bbimg {
+        padding: 0 20px 30px;
+    }
+
+    .bimg {
+        width: min(350px, 100%);
+    }
+
+    .join {
+        flex-direction: column;
+        padding: 0 20px 30px;
+    }
+
+    .contact p {
+        margin: 20px;
+        text-align: center;
+    }
+
+    .tchi figure {
+        flex-wrap: wrap;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 4px;
+        padding: 12px 20px;
+        text-align: center;
+    }
+
+    .prop > p {
+        padding: 0 20px 50px;
+        font-size: 20px;
+    }
+
+    .prop h1,
+    .comp h1 {
+        margin: 30px 20px;
+        text-align: center;
+    }
+
+    .comp ol {
+        margin: 20px;
+        padding: 20px 50px;
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navig li a,
+    .navig li {
+        font-size: 12px;
+    }
+
+    .navig li a {
+        gap: 5px;
+    }
+
+    .navig li a .img,
+    .navig > li > .img {
+        width: 12px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    span.vict {
+        font-size: 36px;
+    }
+
+    p.pii,
+    p.piii {
+        font-size: 18px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    h2 {
+        gap: 8px;
+        font-size: 24px;
+    }
+
+    h2 span {
+        width: 28px;
+    }
+
+    .spani {
+        flex-direction: column;
+    }
+
+    .sp {
+        max-width: 100%;
+    }
+
+    .tchai {
+        width: 100%;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .tchai h4 {
+        width: 100%;
+        margin: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .tchi figure {
+        flex-direction: column;
+        margin: 0;
+    }
+
+    .tchi figure img {
+        width: 180px;
+    }
+
+    .bimg {
+        height: 240px;
+    }
+
+    .prop > p {
+        font-size: 18px;
+    }
+}
